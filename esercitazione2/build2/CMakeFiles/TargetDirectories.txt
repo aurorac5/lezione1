@@ -1,0 +1,4 @@
+/home/pcsdocker/Data/lezione1/esercitazione2/build2/CMakeFiles/esercizio2.dir
+/home/pcsdocker/Data/lezione1/esercitazione2/build2/CMakeFiles/esempio_algoritmo.dir
+/home/pcsdocker/Data/lezione1/esercitazione2/build2/CMakeFiles/edit_cache.dir
+/home/pcsdocker/Data/lezione1/esercitazione2/build2/CMakeFiles/rebuild_cache.dir

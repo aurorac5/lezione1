@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wshadow -Werror=vla -Wl,--dependency-file=CMakeFiles/esempio_algoritmo.dir/link.d CMakeFiles/esempio_algoritmo.dir/esempio_algoritmo.cpp.o -o esempio_algoritmo
