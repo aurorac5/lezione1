@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wshadow -Werror=vla -Wl,--dependency-file=CMakeFiles/selectionsort_test.dir/link.d CMakeFiles/selectionsort_test.dir/selectionsort_test.cpp.o -o selectionsort_test

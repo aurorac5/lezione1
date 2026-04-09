@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wshadow -Werror=vla -Wl,--dependency-file=CMakeFiles/bubblesort_test.dir/link.d CMakeFiles/bubblesort_test.dir/bubblesort_test.cpp.o -o bubblesort_test
