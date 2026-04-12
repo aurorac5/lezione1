@@ -22,6 +22,10 @@ int main(void) {
     //// testo il selection sort su vettori di stringhe
     vector<string> v_string={"aurora","albero","politecnico","pasqua","vacanze","fogliame","zattera","sassolino","caffè","orto"};
     selection_sort(v_string);
+    for (int i = 0; i < 10; i++) {
+        cout << v_string[i] << " ";
+    }
+    cout << "\n";
     if (!is_sorted(v_string)) {
         cout << "errore nel vettore di stringhe" << "\n";
         return EXIT_FAILURE;
