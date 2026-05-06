@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wshadow -Werror=vla -Wl,--dependency-file=CMakeFiles/quicksort_test.dir/link.d CMakeFiles/quicksort_test.dir/quicksort_test.cpp.o -o quicksort_test

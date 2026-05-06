@@ -1,0 +1,6 @@
+/home/pcsdocker/Data/lezione1/esercitazione5/build/CMakeFiles/measure_sorts.dir
+/home/pcsdocker/Data/lezione1/esercitazione5/build/CMakeFiles/mergesort_test.dir
+/home/pcsdocker/Data/lezione1/esercitazione5/build/CMakeFiles/quicksort_test.dir
+/home/pcsdocker/Data/lezione1/esercitazione5/build/CMakeFiles/test.dir
+/home/pcsdocker/Data/lezione1/esercitazione5/build/CMakeFiles/edit_cache.dir
+/home/pcsdocker/Data/lezione1/esercitazione5/build/CMakeFiles/rebuild_cache.dir

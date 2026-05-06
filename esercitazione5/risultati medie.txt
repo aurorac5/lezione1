@@ -1,0 +1,108 @@
+
+vettore di dimensione: 2
+media bubble: 1.6669e-07
+media selection: 1.4817e-07
+media insertion: 1.4839e-07
+media mergesort: 8.3097e-07
+media quicksort: 4.6225e-07
+media sort: 1.2485e-07
+
+vettore di dimensione: 4
+media bubble: 2.486e-07
+media selection: 2.2752e-07
+media insertion: 2.2381e-07
+media mergesort: 1.99022e-06
+media quicksort: 1.1124e-06
+media sort: 2.6029e-07
+
+vettore di dimensione: 8
+media bubble: 7.0534e-07
+media selection: 5.2836e-07
+media insertion: 4.7105e-07
+media mergesort: 5.04812e-06
+media quicksort: 2.6496e-06
+media sort: 5.9255e-07
+
+vettore di dimensione: 16
+media bubble: 2.12663e-06
+media selection: 1.85857e-06
+media insertion: 1.14938e-06
+media mergesort: 1.09529e-05
+media quicksort: 3.65122e-06
+media sort: 1.18028e-06
+
+vettore di dimensione: 32
+media bubble: 6.37211e-06
+media selection: 4.83687e-06
+media insertion: 3.0793e-06
+media mergesort: 1.68373e-05
+media quicksort: 5.72947e-06
+media sort: 2.27226e-06
+
+vettore di dimensione: 64
+media bubble: 2.8604e-05
+media selection: 1.41273e-05
+media insertion: 1.59132e-05
+media mergesort: 3.65478e-05
+media quicksort: 1.16535e-05
+media sort: 4.64058e-06
+
+vettore di dimensione: 128
+media bubble: 5.19046e-05
+media selection: 2.16242e-05
+media insertion: 2.86155e-05
+media mergesort: 5.54742e-05
+media quicksort: 2.17419e-05
+media sort: 1.01848e-05
+
+vettore di dimensione: 256
+media bubble: 0.000295471
+media selection: 9.93781e-05
+media insertion: 0.000118015
+media mergesort: 0.000209861
+media quicksort: 0.000100544
+media sort: 4.57147e-05
+
+vettore di dimensione: 512
+media bubble: 0.000892136
+media selection: 0.000296675
+media insertion: 0.000507238
+media mergesort: 0.000367895
+media quicksort: 0.000135618
+media sort: 5.02282e-05
+
+vettore di dimensione: 1024
+media bubble: 0.00337803
+media selection: 0.00114483
+media insertion: 0.00210891
+media mergesort: 0.000639446
+media quicksort: 0.000275713
+media sort: 0.000120503
+
+vettore di dimensione: 2048
+media bubble: 0.0138646
+media selection: 0.00452752
+media insertion: 0.0086396
+media mergesort: 0.00158211
+media quicksort: 0.000599279
+media sort: 0.000287343
+
+vettore di dimensione: 4096
+media bubble: 0.0607485
+media selection: 0.0180698
+media insertion: 0.0348199
+media mergesort: 0.0034326
+media quicksort: 0.00169437
+media sort: 0.00052876
+
+vettore di dimensione: 8192
+media bubble: 0.262005
+media selection: 0.0732692
+media insertion: 0.146158
+media mergesort: 0.0237963
+media quicksort: 0.0116058
+media sort: 0.00122238
+
+Guardando i risultati e il grafico rappresentante la media dei tempi si nota che per vettori di dimensioni inferiori a 50 circa l'algoritmo di ordinamento mediamente più efficace è l'insertion sort. Il motivo per cui vince per vettori di piccole dimensioni è che è un algoritmo quadratico, e in quanto tale prima di una determinata soglia si trova al di sotto degli algoritmi logaritmici.
+Confrontando infatti il merge sort e il quicksort con gli altri 3 si nota che nella prima metà del grafico si trovano al di sopra di essi (più lenti) ma più si aumenta la dimensione del vettore più si invertono i ruoli.
+Questo è dovuto alla ricorsione che devono effettuare gli algoritmi logaritmici, la quale per grandi dimensioni è estremamente vantaggiosa mentre per dimensioni inferiori risulta più veloce compiere cicli semplici.

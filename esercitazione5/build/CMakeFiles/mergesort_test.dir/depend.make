@@ -1,0 +1,2 @@
+# Empty dependencies file for mergesort_test.
+# This may be replaced when dependencies are built.
