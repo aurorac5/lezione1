@@ -1,0 +1,3 @@
+/home/pcsdocker/Data/lezione1/esercitazione7/build/CMakeFiles/main.dir
+/home/pcsdocker/Data/lezione1/esercitazione7/build/CMakeFiles/edit_cache.dir
+/home/pcsdocker/Data/lezione1/esercitazione7/build/CMakeFiles/rebuild_cache.dir
